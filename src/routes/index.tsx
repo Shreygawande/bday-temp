@@ -5,52 +5,48 @@ import { Camera, Mail, Gift, Flower2, Home, Heart, Lock } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-  meta: [
-    {
-      title: "A Little Gift For You 💌",
-    },
-    {
-      name: "description",
-      content: "A tiny interactive love letter, made just for you.",
-    },
-
-    // Open Graph
-    {
-      property: "og:title",
-      content: "A Little Gift For You 💌",
-    },
-    {
-      property: "og:description",
-      content: "A tiny interactive love letter, made just for you.",
-    },
-    {
-      property: "og:type",
-      content: "website",
-    },
-    {
-      property: "og:image",
-      content: "https://bdayass.vercel.app/preview.jpg",
-    },
-
-    // Twitter
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:title",
-      content: "A Little Gift For You 💌",
-    },
-    {
-      name: "twitter:description",
-      content: "A tiny interactive love letter, made just for you.",
-    },
-    {
-      name: "twitter:image",
-      content: "https://bdayass.vercel.app/preview.jpg",
-    },
-  ],
-}),
+    meta: [
+      {
+        title: "A Little Gift For You 💌",
+      },
+      {
+        name: "description",
+        content: "A tiny interactive love letter, made just for you.",
+      },
+      {
+        property: "og:title",
+        content: "A Little Gift For You 💌",
+      },
+      {
+        property: "og:description",
+        content: "A tiny interactive love letter, made just for you.",
+      },
+      {
+        property: "og:type",
+        content: "website",
+      },
+      {
+        property: "og:image",
+        content: "https://bdayass.vercel.app/preview.jpg",
+      },
+      {
+        name: "twitter:card",
+        content: "summary_large_image",
+      },
+      {
+        name: "twitter:title",
+        content: "A Little Gift For You 💌",
+      },
+      {
+        name: "twitter:description",
+        content: "A tiny interactive love letter, made just for you.",
+      },
+      {
+        name: "twitter:image",
+        content: "https://bdayass.vercel.app/preview.jpg",
+      },
+    ],
+  }),
 
   component: Index,
 });
