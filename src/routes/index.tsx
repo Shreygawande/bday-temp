@@ -232,11 +232,11 @@ function Hub({ setView }: { setView: (v: View) => void }) {
 /* ---------------- View 3: Bouquet ---------------- */
 function Bouquet() {
   const affirmations = [
-    "You make my world brighter ✨",
-    "I'm so proud of you 🌷",
-    "You're my favorite hello",
-    "I fall for you daily 💗",
-    "My home is wherever you are",
+    "Drink some water, you menace 💧",
+    "Send Nudes 🌷",
+    "You're my favorite notifications 📱",
+    "Remember to be nice to yourself 💗",
+    "You deserve good things, like me 🌼",
   ];
   const positions = [
     "top-6 left-6",
@@ -326,20 +326,22 @@ function Letter() {
             "repeating-linear-gradient(0deg, transparent, transparent 30px, rgba(200,150,160,0.08) 31px)",
         }}
       >
-        <h2 className="font-script text-4xl text-pink-500">To my love,</h2>
+        <h2 className="font-script text-4xl text-pink-500">To dear Shay,</h2>
         <div className="mt-6 space-y-4 font-serif-soft text-lg leading-relaxed text-[color:var(--maroon)]">
           <p>
-            No matter how many miles are between us, you feel closer than my own heartbeat.
-            Every morning I wake up already missing you, and every night I fall asleep
-            thinking about the day we finally close the distance.
+            No matter how many miles are between us, you've become one of the closest people in my life.
+            It's funny how someone I've never met in person can feel so familiar. Thank me for always
+            being there, no matter the distance heheh.
           </p>
           <p>
-            You are my softest thought and my loudest joy. Thank you for being patient with
-            timezones, glitchy calls, and long silences that still somehow feel like home.
+             I honestly didn't expect an online stranger to become one of the people I talk
+             to the most... yet here you are, refusing to leave. Not that I'm complaining.
+             (Maybe just a little.)
           </p>
           <p>
-            I don't know exactly when — but I know we'll get our forever. Until then,
-            this little page is a hug you can open whenever you need one.
+            Thank you for staying through the different time zones, late-night talks,
+            and all the little moments we've shared. I hope this page reminds you how much you mean to
+            me as a friend, and that you'll always have someone cheering you on from afar.
           </p>
         </div>
         <p className="mt-8 font-script text-3xl text-pink-500">— Yours, always 💌</p>
@@ -408,8 +410,8 @@ function Gatekeeper() {
 function FuturePlans() {
   const cards = [
     { front: "One day…", back: "The First Hug", emoji: "🤗" },
-    { front: "You'll see…", back: "Our Little Home", emoji: "🏡" },
-    { front: "Trust me…", back: "Side by Side", emoji: "💕" },
+    { front: "You'll see…", back: "Ma dihh in you", emoji: "🍑" },
+    { front: "Trust me…", back: "You'll get better", emoji: "😂" },
   ];
   return (
     <div className="flex min-h-screen flex-col items-center justify-center px-6 py-16">
@@ -417,7 +419,7 @@ function FuturePlans() {
         Future Plans
       </h2>
       <p className="mt-3 font-script text-2xl text-pink-500">
-        Click each card to peek at us
+        Click each card to see what's coming next
       </p>
       <div className="mt-10 flex flex-wrap justify-center gap-6">
         {cards.map((c, i) => (
