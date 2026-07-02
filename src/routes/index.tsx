@@ -52,6 +52,9 @@ export const Route = createFileRoute("/")({
   ],
 }),
 
+  component: Index,
+});
+
 type View = "landing" | "hub" | "bouquet" | "letter" | "gatekeeper";
 
 // 🔧 Personalize this name — the gatekeeper unlock word (case-insensitive)
